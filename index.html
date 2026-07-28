@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Emoji Memory Card Game</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background">
+        <span>😀</span>
+        <span>🎈</span>
+        <span>🚀</span>
+        <span>🍕</span>
+        <span>⭐</span>
+        <span>🎮</span>
+        <span>🌈</span>
+        <span>💙</span>
+        <span>🎵</span>
+        <span>⚽</span>
+    </div>
+
+    <div class="container">
+
+        <!-- Heading -->
+        <h1 class="title">
+            🧠 Emoji Memory Match
+        </h1>
+
+        <p class="subtitle">
+            Flip the cards and find every matching pair!
+        </p>
+
+        <!-- Control Panel -->
+        <section class="controls">
+
+            <div class="info-box">
+
+                <div class="info-card">
+                    <h3>⏱ Time</h3>
+                    <p id="timer">00:00</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>🎯 Moves</h3>
+                    <p id="moves">0</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>🏆 Best Moves</h3>
+                    <p id="bestMoves">--</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>⚡ Best Time</h3>
+                    <p id="bestTime">--</p>
+                </div>
+
+            </div>
+
+            <button id="restartBtn">
+                🔄 Restart Game
+            </button>
+
+        </section>
+
+        <!-- Memory Grid -->
+        <section id="gameBoard" class="game-board">
+
+            <!-- Cards Generated Using JavaScript -->
+
+        </section>
+
+    </div>
+
+    <!-- Win Popup -->
+
+    <div id="popup" class="popup">
+
+        <div class="popup-content">
+
+            <h2>🎉 Congratulations!</h2>
+
+            <p>You matched every emoji!</p>
+
+            <div class="result">
+
+                <p>
+                    ⏱ Time :
+                    <span id="finalTime"></span>
+                </p>
+
+                <p>
+                    🎯 Moves :
+                    <span id="finalMoves"></span>
+                </p>
+
+            </div>
+
+            <button id="playAgain">
+                🎮 Play Again
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Template for Cards -->
+
+    <template id="cardTemplate">
+
+        <div class="card">
+
+            <div class="card-inner">
+
+                <div class="card-front">
+                    ❓
+                </div>
+
+                <div class="card-back">
+                    😀
+                </div>
+
+            </div>
+
+        </div>
+
+    </template>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
